@@ -1,0 +1,9 @@
+# Core parsing and Excel export
+pdfplumber>=0.11,<0.12
+python-docx>=1.1,<2
+pandas>=2.2,<4
+openpyxl>=3.1,<4
+spacy>=3.8,<4
+
+# Windows only: Outlook and legacy .doc automation
+pywin32>=306; platform_system == "Windows"
