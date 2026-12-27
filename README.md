@@ -4,14 +4,12 @@ A collection of Python projects, exercises, and practical development work.
 
 This repository is part of the **MachineMinds-31** portfolio, focused on Data Analytics, Python, Machine Learning, and applied AI.
 
-## What you'll find
+## Projects
 
-Depending on the project, work may include:
-- Python fundamentals and problem solving
-- Data processing and analysis
-- Automation scripts
-- Reusable functions and small applications
-- Integrations with analytics or machine learning workflows
+| Project | Description |
+|---|---|
+| [Resume Parser](./Resume_Parser/) | Extracts selected fields from resume attachments in a local Outlook folder and exports them to Excel; also includes a Word document merging utility. |
+| [Bulk Document Merger](./Bulk_Document_Merger/) | Command-line utility to combine DOCX files from a folder into one Word document. |
 
 ## Getting started
 
@@ -20,12 +18,7 @@ Depending on the project, work may include:
 3. Create and activate a virtual environment.
 4. Install the dependencies listed for that project.
 
-```bash
-python -m venv .venv
-python -m pip install -r requirements.txt
-```
-
-Run the relevant script or notebook as described in its project documentation. Not every project necessarily uses the same dependencies.
+Each project has its own requirements file because dependencies differ between projects.
 
 ## Project documentation checklist
 
@@ -33,7 +26,7 @@ Each substantial project should include:
 - Problem statement and features
 - Python version and dependencies
 - Setup and run instructions
-- Example input/output or screenshots
+- Example input/output or screenshots using synthetic data
 - Tests or validation
 - Limitations and future improvements
 
